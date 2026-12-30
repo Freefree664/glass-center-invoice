@@ -1,0 +1,18 @@
+{
+  "name": "GLASS CENTER Invoice Desk",
+  "short_name": "GLASS CENTER",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101617",
+  "theme_color": "#14191b",
+  "description": "Private invoice and customer workspace for GLASS CENTER.",
+  "icons": [
+    {
+      "src": "./assets/glass-center-round-logo.webp",
+      "sizes": "300x300",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
