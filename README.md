@@ -24,6 +24,8 @@ Supabase Auth stores the password using its managed password handling; the PIN i
 For a single-owner shop, after the intended owner's account is created and verified, disable public sign-ups in Supabase Auth settings. Keep account recovery configured for the owner.
 
 ## Deployment
+
+Deployment workflow is configured to publish the repository root through GitHub Pages.
 The `.github/workflows/deploy.yml` workflow deploys the repository root to GitHub Pages whenever `main` changes. In repository Settings → Pages, select **GitHub Actions** as the publishing source if it is not already selected.
 
 Expected address: https://freefree664.github.io/glass-center-invoice/
