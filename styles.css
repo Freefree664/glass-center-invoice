@@ -78,3 +78,81 @@
 .bill-final-line{border-top:1px solid var(--bill-line);padding:9px 34px 12px;text-align:center;color:#75837b!important;font-size:7px;letter-spacing:2.1px;font-weight:800}
 @media(max-width:720px){.invoice-paper{padding:0}.bill-masthead{padding:17px 15px;gap:10px}.bill-brand-logo{width:145px;max-height:55px}.bill-doc-title h1{font-size:25px}.bill-doc-title>span,.bill-doc-title>small{font-size:6px;letter-spacing:1px}.bill-meta{padding:15px;grid-template-columns:1fr;gap:12px}.bill-parties{padding:0 15px 15px;grid-template-columns:1fr}.bill-section-heading{margin:0 15px 8px}.bill-table{width:calc(100% - 30px);margin:0 15px;min-width:650px}.bill-lower{padding:15px;grid-template-columns:1fr;gap:12px}.bill-pay-row{margin:0 15px;padding:12px}.bill-bottom{padding:18px 15px 12px}.bill-final-line{padding-left:15px;padding-right:15px}}
 @media print{.invoice-paper{width:100%;max-width:none;border:0;box-shadow:none;border-radius:0;overflow:visible;-webkit-print-color-adjust:exact;print-color-adjust:exact}.bill-masthead{padding:7mm 8mm 5mm}.bill-meta{padding:5mm 8mm}.bill-parties{padding:0 8mm 5mm}.bill-section-heading{margin-left:8mm;margin-right:8mm}.bill-table{width:calc(100% - 16mm);margin-left:8mm;margin-right:8mm}.bill-lower{padding:5mm 8mm}.bill-pay-row{margin-left:8mm;margin-right:8mm}.bill-bottom{padding:6mm 8mm 4mm}.bill-final-line{padding-left:8mm;padding-right:8mm}.bill-table tr,.bill-pay-row,.bill-lower{break-inside:avoid}.bill-brand-logo{width:48mm;max-height:18mm}}
+
+
+/* Refined premium invoice v2 */
+.invoice-paper{position:relative;background:#fff;border:1px solid #d8e1dc;border-radius:5px;box-shadow:0 24px 65px rgba(12,31,24,.14);color:#17231f}
+.invoice-paper:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(7,84,61,.018),transparent 34%);z-index:0}
+.invoice-paper>*{position:relative;z-index:1}
+.bill-accent{height:5px;background:linear-gradient(90deg,#092d23 0%,#0a6045 58%,#c3a56a 100%)}
+.bill-masthead{padding:27px 38px 23px;border-bottom:1px solid #e3e9e5}
+.bill-brand-logo{width:225px;max-height:78px}
+.bill-doc-title h1{font-family:Georgia,"Times New Roman",serif;font-size:38px;letter-spacing:3px;font-weight:500;color:#092f24}
+.bill-doc-title>span{color:#987a43;letter-spacing:1.55px}
+.bill-meta{padding:24px 38px;background:linear-gradient(115deg,#f7faf8 0%,#fff 62%)}
+.bill-company>strong{font-family:Georgia,"Times New Roman",serif;font-size:16px;letter-spacing:.15px}
+.bill-company p{max-width:330px}
+.bill-number-card{border-color:#dce6df;border-radius:5px;box-shadow:0 4px 14px rgba(15,50,35,.035)}
+.bill-number-card>div:first-child strong{font-size:15px;letter-spacing:.45px}
+.bill-parties{padding:0 38px 24px}
+.bill-party{border-radius:5px;border-color:#dce6df;background:#fff}
+.bill-customer-name{font-family:Georgia,"Times New Roman",serif;font-size:17px}
+.bill-section-heading{margin:0 38px 10px;border-bottom:1px solid #0b3c2d}
+.bill-section-heading span{color:#987a43}
+.bill-section-heading strong{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-weight:600}
+.bill-table{width:calc(100% - 76px);margin:0 38px;table-layout:fixed}
+.bill-table th{padding:12px 9px;background:#0b3428;font-size:7.5px;letter-spacing:.8px}
+.bill-table th:nth-child(1){width:6%}
+.bill-table th:nth-child(2){width:30%}
+.bill-table th:nth-child(3){width:24%}
+.bill-table th:nth-child(4){width:8%;text-align:center}
+.bill-table th:nth-child(5){width:15%;text-align:right}
+.bill-table th:nth-child(6){width:17%;text-align:right}
+.bill-table td{padding:13px 9px;border-bottom:1px solid #e7ede9;font-size:9px;line-height:1.5}
+.bill-table tbody tr:nth-child(even){background:#fbfcfb}
+.bill-table .bill-item-cell strong{font-size:10px;font-weight:700}
+.bill-table .bill-spec-cell strong{display:block;font-size:9px;font-weight:650}
+.bill-table .bill-spec-cell small{font-size:8px}
+.bill-lower{grid-template-columns:1fr 285px;gap:30px;padding:22px 38px}
+.bill-note-box{background:#f6f8f6;border-left-color:#b08c4e;border-radius:2px 5px 5px 2px}
+.bill-note-box .bill-kicker{color:#987a43}
+.bill-thanks{font-size:16px}
+.bill-totals{border-radius:5px;border-color:#dce6df;padding:13px 15px}
+.bill-totals .bill-grand{background:#0b3428;margin:7px -15px;padding:13px 15px}
+.bill-totals .bill-grand strong{font-family:Georgia,"Times New Roman",serif;font-size:20px}
+.bill-pay-row{margin:0 38px;padding:16px 19px;border-radius:5px;border-color:#dce5df;background:#f6f9f7}
+.bill-pay-copy strong{font-family:Georgia,"Times New Roman",serif;font-size:15px}
+.bill-qr-wrap{flex-basis:112px;border-color:#d5dfd8;border-radius:4px;padding:6px}
+.bill-qr-wrap img{width:94px;height:94px}
+.bill-bottom{padding:25px 38px 16px}
+.bill-signature{min-width:205px;border-color:#a8b4ac}
+.bill-signature span{letter-spacing:1.1px}
+.bill-signature strong{font-family:Georgia,"Times New Roman",serif;font-size:12px}
+.bill-footer-brand strong{letter-spacing:1.4px}
+.bill-final-line{padding:11px 38px 14px;background:#f8faf8;color:#728078!important;letter-spacing:1.7px}
+@media(max-width:720px){
+ .bill-masthead{padding:16px 14px;gap:8px}.bill-brand-logo{width:138px;max-height:50px}
+ .bill-doc-title h1{font-size:25px;letter-spacing:1.5px}
+ .bill-meta{padding:14px}.bill-parties{padding:0 14px 15px}
+ .bill-section-heading{margin:0 14px 9px}
+ .bill-table{width:calc(100% - 28px);margin:0 14px;min-width:0}
+ .bill-table th{padding:8px 4px;font-size:6px;letter-spacing:.15px;white-space:normal}
+ .bill-table th:nth-child(1){width:6%}.bill-table th:nth-child(2){width:27%}.bill-table th:nth-child(3){width:25%}.bill-table th:nth-child(4){width:8%}.bill-table th:nth-child(5){width:16%}.bill-table th:nth-child(6){width:18%}
+ .bill-table td{padding:8px 4px;font-size:7px;overflow-wrap:anywhere}
+ .bill-table .bill-item-cell strong,.bill-table .bill-spec-cell strong{font-size:7.5px}
+ .bill-table .bill-spec-cell small{font-size:6.5px}
+ .bill-lower{padding:14px;grid-template-columns:1fr;gap:11px}
+ .bill-pay-row{margin:0 14px;padding:11px}.bill-bottom{padding:17px 14px 12px}
+ .bill-signature{min-width:135px}.bill-footer-brand small{max-width:150px}
+ .bill-final-line{padding:9px 14px 11px;font-size:6px;letter-spacing:1px}
+}
+@media print{
+ .invoice-paper{box-shadow:none;border:0;border-radius:0;overflow:visible}
+ .bill-masthead{padding:6mm 7mm 5mm}.bill-meta{padding:5mm 7mm}
+ .bill-parties{padding:0 7mm 5mm}.bill-section-heading{margin-left:7mm;margin-right:7mm}
+ .bill-table{width:calc(100% - 14mm);margin-left:7mm;margin-right:7mm}
+ .bill-table th{font-size:7pt;padding:2.5mm 1.5mm}.bill-table td{font-size:8pt;padding:2.8mm 1.5mm}
+ .bill-lower{padding:5mm 7mm}.bill-pay-row{margin-left:7mm;margin-right:7mm}
+ .bill-bottom{padding:6mm 7mm 4mm}.bill-final-line{padding-left:7mm;padding-right:7mm}
+ .bill-table tr,.bill-pay-row,.bill-lower{break-inside:avoid;page-break-inside:avoid}
+}
