@@ -1,0 +1,1 @@
+window.GC_CONFIG = {url:"https://didnqxkskcfidblgcinj.supabase.co",publishableKey:"sb_publishable_rMuTFNsKtpla0nTSc-s-Rg_qYVSPlnB"};
